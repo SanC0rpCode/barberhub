@@ -1,0 +1,29 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime databases (never commit local/demo data)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# User-uploaded media and local logs
+uploads/*
+!uploads/.gitkeep
+*.log
+
+# Editor / OS files
+.DS_Store
+.vscode/

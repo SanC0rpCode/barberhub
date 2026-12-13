@@ -1,0 +1,13 @@
+services:
+  barberhub:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      BARBERHUB_DATABASE_URL: sqlite:////app/data/barberhub.db
+      BARBERHUB_SECURE_COOKIE: "0"
+    volumes:
+      - barberhub_data:/app/data
+    restart: unless-stopped
+volumes:
+  barberhub_data:

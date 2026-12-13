@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171917">
+  <meta name="description" content="BarberHub: descubre barberías, agenda tu próximo corte y administra tu negocio desde una sola plataforma.">
+  <title>BarberHub — Tu estilo, a tu tiempo</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-action="navigate" data-route="discover" aria-label="BarberHub, inicio">
+        <span class="brand-mark">b<span>.</span></span>
+        <span class="brand-copy"><strong>barber<span>hub</span></strong><small>GOOD CUTS. GOOD DAYS.</small></span>
+      </a>
+      <div class="sidebar-rule"></div>
+      <div class="workspace-label">PLATAFORMA</div>
+      <nav class="nav-list" aria-label="Navegación principal">
+        <button class="nav-link active" data-action="navigate" data-route="discover"><span class="nav-icon" data-icon="compass"></span><span>Explorar barberías</span><span class="nav-arrow">↗</span></button>
+        <div class="workspace-label nav-section-label">MI ESPACIO</div>
+        <button class="nav-link" data-action="navigate" data-route="dashboard" data-auth-required="true"><span class="nav-icon" data-icon="grid"></span><span>Resumen</span></button>
+        <button class="nav-link" data-action="navigate" data-route="agenda" data-auth-required="true"><span class="nav-icon" data-icon="calendar"></span><span>Agenda</span><span class="nav-count" id="nav-today-count"></span></button>
+        <button class="nav-link" data-action="navigate" data-route="services" data-role-required="owner"><span class="nav-icon" data-icon="scissors"></span><span>Servicios</span></button>
+        <button class="nav-link" data-action="navigate" data-route="team" data-role-required="owner"><span class="nav-icon" data-icon="users"></span><span>Equipo</span></button>
+        <button class="nav-link customer-nav hidden" data-action="navigate" data-route="my-bookings"><span class="nav-icon" data-icon="ticket"></span><span>Mis citas</span></button>
+        <button class="nav-link admin-nav hidden" data-action="navigate" data-route="platform"><span class="nav-icon" data-icon="layers"></span><span>Consola global</span></button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-promo">
+        <div class="promo-orbit"><span></span><span></span><span></span></div>
+        <p class="eyebrow">BARBERHUB PRO</p>
+        <strong>Tu negocio, con mejor ritmo.</strong>
+        <p>Agenda clara. Clientes felices. Todo en un mismo lugar.</p>
+        <button class="promo-link" data-action="navigate" data-route="dashboard">Ver mi espacio <span>→</span></button>
+      </div>
+      <div class="sidebar-bottom" id="sidebar-account"></div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu icon-button" data-action="toggle-sidebar" aria-label="Abrir menú"><span data-icon="menu"></span></button>
+        <div class="breadcrumbs"><span>BARBERHUB</span><i>/</i><strong id="breadcrumb-current">Explorar</strong></div>
+        <div class="topbar-actions">
+          <label class="global-search" for="global-search"><span data-icon="search"></span><input id="global-search" type="search" placeholder="Busca barberías o ciudades…" autocomplete="off"><kbd>⌘ K</kbd></label>
+          <button class="icon-button notification-button" data-action="notifications" aria-label="Notificaciones"><span data-icon="bell"></span><b></b></button>
+          <button class="top-avatar" id="top-avatar" data-action="account" aria-label="Cuenta"><span>G</span></button>
+        </div>
+      </header>
+      <section class="page-content" id="view" aria-live="polite">
+        <div class="loading-screen"><span class="loader"></span><p>Preparando tu siguiente corte…</p></div>
+      </section>
+      <footer class="app-footer"><span>© 2026 BarberHub</span><span><i class="status-dot"></i> Plataforma operativa</span><span>Diseñado para buenos cortes.</span></footer>
+    </main>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
